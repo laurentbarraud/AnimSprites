@@ -28,11 +28,6 @@ Started as an autonomous school project, this demonstrates how a basic platforme
 - Screen boundary enforcement
 - Runtime object management (platforms and interactive elements)
 - Level seralization and deserialization integrity — inserted objects persist across application restarts.
-  
-## How to run
-1. Clone the repository with Git
-2. Open the '.sln' file in Visual Studio 2022
-3. Build the project with Ctrl+B and run it. 
 
 ## Controls
 - left and right arrows keys : moving the sprite
@@ -47,8 +42,23 @@ While the build menu is open :
 - delete key : delete selected object
 - escape key or B key : close build menu and disable build editor mode.
 
+## How to run
+- Click on the green Code button of this page and copy the link .git
+- Open Visual Studio 2026
+- Click on Clone a repository
+- Paste the .git link into repository location and click on Clone button
+- Once the project is loaded, switch the build configuration to Release in the top toolbar
+- Build the project with Ctrl+B
+- Run it. 
+
 ## Download
 Go to the [Releases](https://github.com/laurentbarraud/AnimSprites/releases) page to download a ZIP archive that includes a compiled x64 executable.
+
+### Contributing
+For any suggestion of improvement or bug report, feel free to:
+- Open an issue
+- Submit a PR if you can code it yourself 
+- Or contact me by mail.
 
 ### References:
 - Three basic steps for using DrawImage:
