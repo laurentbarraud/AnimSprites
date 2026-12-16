@@ -48,7 +48,7 @@ While the build menu is open :
 - escape key or B key : close build menu and disable build editor mode.
 
 ## Download
-Go to the [Releases](https://github.com/laurentbarraud/AnimSprites/releases) page to download a ZIP archive that includes a compiled x64 executable, for Windows 7 and later (x64-based).
+Go to the [Releases](https://github.com/laurentbarraud/AnimSprites/releases) page to download a ZIP archive that includes a compiled x64 executable.
 
 ### References:
 - Three basic steps for using DrawImage:
