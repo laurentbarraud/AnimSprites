@@ -10,7 +10,7 @@ A 2D platformer foundation written in C#, using WinForms and the built-in GDI+ g
 <img src="https://raw.githubusercontent.com/laurentbarraud/AnimSprites/refs/heads/master/AnimSprites-screenshot.jpg" width="500" alt="screenshot of the platformer" >
 </p>
 
-Started as an autonomous school project, this demonstrates how a basic platformer can be built from scratch without any external libraries.
+Started as a school research, this demonstrates how a basic platformer can be built from scratch without any external libraries.
 
 ## Features
 - 🎮 Smooth sprite animations for walking, jumping and attacking, with refined airborne state management
@@ -43,7 +43,7 @@ While the build menu is open :
 - escape key or B key : close build menu and disable build editor mode.
 
 ## How to run
-- Click on the green Code button of this page and copy the link .git
+- Click on the green Code button of this page and copy the .git link
 - Open Visual Studio 2026
 - Click on Clone a repository
 - Paste the .git link into repository location and click on Clone button
@@ -53,6 +53,7 @@ While the build menu is open :
 
 ## Download
 Go to the [Releases](https://github.com/laurentbarraud/AnimSprites/releases) page to download a ZIP archive that includes a compiled x64 executable.
+Recommended if you prefer testing without installing Visual Studio. 
 
 ### Contributing
 For any suggestion of improvement or bug report, feel free to:
